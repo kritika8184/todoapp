@@ -1,0 +1,19 @@
+package com.todo.application.repository;
+
+import com.todo.application.domain.Role;
+import com.todo.application.domain.User;
+import java.util.List;
+import java.util.Optional;
+import java.util.UUID;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface UserRepository extends JpaRepository<User, UUID> {
+
+    Optional<User> findByEmail(String email);
+
+    boolean existsByEmail(String email);
+
+    List<User> findByOrganizationId(UUID organizationId);
+
+    long countByOrganizationIdAndRole(UUID organizationId, Role role);
+}
