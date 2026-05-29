@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.login {
+  max-width: 360px;
+  margin: 4rem auto;
+  padding: 2rem;
+  background: #1e293b;
+  border-radius: 12px;
+}
+
+.login input,
+.login button {
+  display: block;
+  width: 100%;
+  margin: 0.5rem 0;
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: inherit;
+}
+
+.login button {
+  background: #3b82f6;
+  border: none;
+  cursor: pointer;
+}
+
+.board header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.columns {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  overflow-x: auto;
+}
+
+.column {
+  min-width: 220px;
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.column h2 {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: #94a3b8;
+}
+
+.card {
+  background: #0f172a;
+  border-radius: 8px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.card button {
+  margin-top: 0.5rem;
+  padding: 0.35rem 0.6rem;
+  border: none;
+  border-radius: 6px;
+  background: #22c55e;
+  color: #052e16;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.error {
+  color: #f87171;
+}
+
+.hint {
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
